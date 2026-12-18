@@ -1,0 +1,14 @@
+swift-form-urlencoded
+Copyright (c) 2026 The bare-swift Project Authors.
+
+This product is licensed under the Apache License, Version 2.0, with LLVM
+exceptions. See LICENSE for details.
+
+This product includes software derived from the following Rust crate:
+
+  form_urlencoded  — https://crates.io/crates/form_urlencoded  (MIT OR Apache-2.0)
+                     (part of https://github.com/servo/rust-url)
+
+See that crate for the original source and license. The Swift translation
+is independent; no Rust source is included. The algorithms follow the
+WHATWG URL Standard, section 5 (application/x-www-form-urlencoded).
